@@ -1,6 +1,6 @@
 ﻿# Google Forms - Full Width Fix
 
-Userscript Tampermonkey / Violentmonkey qui force Google Forms en pleine largeur (vue formulaire et éditeur).
+Script Tampermonkey / Violentmonkey qui force Google Forms en pleine largeur (vue formulaire et éditeur).
 
 ## Installation
 
@@ -10,8 +10,4 @@ Userscript Tampermonkey / Violentmonkey qui force Google Forms en pleine largeur
 
 ## Fonctionnement
 
-Le script élargit dynamiquement les conteneurs Google Forms (souvent limités ~770px) à 100% de la largeur de la fenêtre, y compris après les mises à jour du DOM.
-
-## Licence
-
-MIT — auteur Kyorai
+Le script élargit dynamiquement les conteneurs Google Forms (souvent limités ~770px) à 100% de la largeur de la fenêtre.
